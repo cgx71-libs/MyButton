@@ -1,0 +1,38 @@
+{
+  "name": "MyButton",
+  "version": "1.0.0",
+  "description": "Gestion avancée de bouton poussoir (Debounce, Click, LongPress, DoubleClick) de manière non-bloquante.",
+  "keywords": [
+    "button",
+    "debounce",
+    "switch",
+    "input",
+    "click",
+    "double-click",
+    "gpio",
+    "control"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cgx71-libs/MyButton"
+  },
+  "authors": [
+    {
+      "name": "Charles Grenouilloux",
+      "email": "ouistibox@gmail.com",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "frameworks": [
+    "arduino"
+  ],
+  "platforms": [
+    "espressif32",
+    "atmelavr"
+  ],
+  "dependencies": {},
+  "build": {
+    "includeDir": "src"
+  }
+}
